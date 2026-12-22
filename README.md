@@ -42,29 +42,22 @@
 - ⭐ **Stars that fill:** each calendar day is an eight-pointed star that colours in as its five prayers are logged.
 - 📿 **Azkar counters:** morning, evening, after prayer, sleep and waking, plus a free tasbih.
 - 📖 **Quran:** log pages and follow your khatma through the month.
-- 🎯 **Daily programme:** 14 tasks worth 100 points a day.
+- 🎯 **Monthly programme:** your own daily tasks and points, scored out of 100.
 - 📈 **Month report:** average, streaks, trend, consistency per task, and what to review.
 - ✅ **Planning:** daily tasks, notes, monthly goals and your own habits.
 - 📴 **Offline and installable:** add it to your Home Screen and open it without a connection.
 - 💾 **Backup and restore:** save everything to a file and load it on another device.
 
-## 🎯 How scoring works
+## 🎯 Your own monthly programme
 
-| Task | Points |
-|---|:---:|
-| 📖 Read one juz of the Quran | 12 |
-| 📖 Read Surat al-Baqarah | 12 |
-| 🔁 Review Surat an-Nisa | 10 |
-| 📚 Study | 10 |
-| 🌅 Wake up early | 8 |
-| 💭 Reflect on an Islamic reading or talk | 8 |
-| 🚶 Walk | 6 |
-| 🌙 Witr prayer | 6 |
-| 📿 Tahlil, salawat, istighfar and tasbih | 5 each |
-| 🤲 Sunnah of Fajr and sunnah of Maghrib | 4 each |
-| **Total** | **100** |
+The app starts with no tasks. You choose them for each Hijri month:
 
-Each dhikr has a daily target of 100, which you can change, and part of the target earns part of the points. The five daily prayers are tracked separately and don't affect the score.
+- ➕ **Add** a task with its own points, and a daily count if it's something you count.
+- ✏️ **Edit or delete** any task from **تعديل المهام**. Deleting one keeps it in the days you already logged.
+- 📋 **Copy** last month's tasks into a new month, or start fresh.
+- 💯 **Score:** each day is worked out of 100, however many tasks or points you use. Counted tasks earn part of their points for part of the count.
+
+Tasks added after you start logging count from that day on. Changing a task's points recalculates earlier days. The five daily prayers are tracked separately and don't affect the score.
 
 The report starts from the first day you log in a Hijri month and leaves today out of the average until the day is over. When the month ends, it becomes the final report.
 
@@ -101,7 +94,6 @@ planner/
 
 **To adapt it,** edit these lists in `planner/index.html`:
 
-- `PG`: programme tasks and points (keep the total at 100)
 - `ZK`: azkar texts and counts
 - `CT`: cities
 - `MT`: prayer time calculation methods
