@@ -17,7 +17,7 @@
 
 </div>
 
-<p dir="rtl">مفكرة شهرية عربية تجمع الصلوات والأذكار وورد القرآن والمهام في صفحة واحدة، بالتقويمين الهجري والميلادي. سجّل يومك، واجمع نقاطك، وشاهد في نهاية الشهر أداءك وما عليك أن تراجعه.</p>
+<p dir="rtl">مفكرة شهرية عربية تجمع الصلوات والأذكار وورد القرآن والمهام في صفحة واحدة، بالتقويمين الهجري والميلادي. اختر مهامك لكل شهر وحدد نقاطها، ثم سجّل يومك، واجمع نقاطك، وشاهد في نهاية الشهر أداءك وما عليك أن تراجعه.</p>
 
 ## 📸 Screenshots
 
@@ -52,14 +52,54 @@
 
 The app starts with no tasks. You choose them for each Hijri month:
 
+| 🌱 Start empty | ✏️ Edit any task |
+|:---:|:---:|
+| <img src="planner/assets/start.png" width="240" alt="A new month with no tasks and buttons to add the first one"> | <img src="planner/assets/edit.png" width="240" alt="Task list in edit mode with the form open for one task"> |
+
 - ➕ **Add** a task with its own points, and a daily count if it's something you count.
 - ✏️ **Edit or delete** any task from **تعديل المهام**. Deleting one keeps it in the days you already logged.
 - 📋 **Copy** last month's tasks into a new month, or start fresh.
+- 📂 **Load from a file** with **أضف من ملف**, handy for preparing a list or sharing one with friends.
 - 💯 **Score:** each day is worked out of 100, however many tasks or points you use. Counted tasks earn part of their points for part of the count.
 
 Tasks added after you start logging count from that day on. Changing a task's points recalculates earlier days. The five daily prayers are tracked separately and don't affect the score.
 
 The report starts from the first day you log in a Hijri month and leaves today out of the average until the day is over. When the month ends, it becomes the final report.
+
+<details>
+<summary><b>📂 Task file format</b></summary>
+
+<br>
+
+Start from [`planner/examples/tasks.json`](planner/examples/tasks.json):
+
+```json
+{
+  "app": "mfk",
+  "data": {
+    "pg-1448-8": {
+      "l": [
+        { "id": "quran", "f": "r_quran", "n": "ورد القرآن", "w": 40 },
+        { "id": "hamd", "f": "r_hamd", "n": "الحمد لله", "w": 30, "g": 100 }
+      ]
+    }
+  }
+}
+```
+
+| Key | Meaning |
+|---|---|
+| `pg-1448-8` | Hijri year and month the list belongs to (here, Sha'ban 1448) |
+| `id` | Short unique name in English letters and digits |
+| `f` | `r_` followed by the same `id` |
+| `n` | Task name shown in the app |
+| `w` | Points, from 1 to 100 |
+| `g` | Daily count, only for counted tasks |
+| `h` | Tip shown in the report, optional |
+
+Loading a file replaces that month's task list and keeps everything else. If the month already has tasks, load it with **استعد نسخة** in Settings.
+
+</details>
 
 ## 📲 Install it on your phone
 
@@ -89,6 +129,7 @@ planner/
 ├── sw.js                  offline support
 ├── manifest.webmanifest   install settings
 ├── icon-192.png, icon-512.png
+├── examples/tasks.json    sample task file
 └── assets/                images for this README
 ```
 
