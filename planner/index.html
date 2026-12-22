@@ -25,12 +25,14 @@ button:disabled{opacity:.45;cursor:default}
 .top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
 .hero h1{font-size:clamp(34px,8vw,52px);line-height:1.15}.hero .sub{font-size:18px;color:#cfe9f5}
 .hero button{background:#ffffff1f;color:#fff}.hero button[aria-pressed=true]{background:#fff;color:#1b3fa8;font-weight:600}
+#inst{display:flex;align-items:center;gap:8px;background:#fff;color:#1b3fa8;font-weight:600;margin-bottom:12px}#inst[hidden]{display:none}
+#how{border:0;border-radius:14px;padding:22px;max-width:min(420px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}#how::backdrop{background:#0a1230b3}#how ol{padding-inline-start:22px;margin:12px 0}#how li{padding:4px 0}
 .next{margin-top:14px;font-size:18px}.next b{font:700 26px "Reem Kufi",sans-serif;font-variant-numeric:tabular-nums}
 .pt{display:grid;grid-template-columns:repeat(6,1fr);margin-top:10px;border-radius:8px;overflow:hidden;background:#ffffff1a}
 .pt div{text-align:center;padding:8px 2px;font-size:14px;line-height:1.5}.pt b{display:block;font-size:15px;white-space:nowrap}.pt .on{background:#c9341a}
 </style>
 <header class="hero band" id="month"><svg aria-hidden="true"><defs><pattern id="gp" width="84" height="84" patternUnits="userSpaceOnUse"><g fill="none" stroke="#fff" stroke-width="2"><rect x="18" y="18" width="48" height="48"/><rect x="18" y="18" width="48" height="48" transform="rotate(45 42 42)"/><path d="M42 8V0M42 76v8M8 42H0M76 42h8M18 18 0 0M66 18 84 0M18 66 0 84M66 66l18 18"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#gp)"/></svg>
-<div><div class="top"><div><h1 id="mt">مفكرة الشهر</h1><p class="sub" id="ms"></p></div>
+<div><button id="inst" type="button" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>ثبّت التطبيق</button><div class="top"><div><h1 id="mt">مفكرة الشهر</h1><p class="sub" id="ms"></p></div>
 <div class="row" style="flex-wrap:wrap"><button id="bg" data-a="cal" data-v="g">ميلادي</button><button id="bh" data-a="cal" data-v="h">هجري</button><button id="prev" data-a="mv" data-v="-1" aria-label="الشهر السابق">السابق</button><button id="tod" data-a="today">اليوم</button><button id="nxt" data-a="mv" data-v="1" aria-label="الشهر التالي">التالي</button></div></div>
 <p class="next" id="np"></p><div class="pt" id="pt"></div></div></header>
 <style>
@@ -79,6 +81,7 @@ nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(
 #toast{position:fixed;bottom:76px;inset-inline:16px;margin:auto;max-width:420px;background:var(--ink);color:var(--bg);border-radius:10px;padding:6px 16px;display:flex;justify-content:space-between;align-items:center;z-index:6}#toast[hidden]{display:none}#toast button{font-weight:700;text-decoration:underline}</style>
 <section class="band" id="set"><h2>الضبط</h2><div id="sets"></div><p class="dim">المواقيت محسوبة فلكيًا وقد تختلف دقائق عن مسجدك، والتاريخ الهجري على تقويم أم القرى؛ عدّله بيوم إن اختلفت رؤية بلدك.</p><h3>النسخة الاحتياطية</h3><p class="dim">بياناتك محفوظة في هذا المتصفح على هذا الجهاز فقط. نزّل نسخة كل أسبوع، واستعدها هنا أو على جهاز آخر.</p><div class="row" style="flex-wrap:wrap;margin:10px 0"><button class="pri" id="bk">نزّل نسخة</button><button class="sec" id="rsb">استعد نسخة</button><input type="file" id="rs" accept=".json,application/json" hidden></div><p class="dim" id="sync" role="status"></p></section>
 <nav aria-label="الأقسام"><a href="#month">الشهر</a><a href="#prog">البرنامج</a><a href="#day">اليوم</a><a href="#azkar">الأذكار</a><a href="#track">المتابعة</a><a href="#set">الضبط</a></nav>
+<dialog id="how" aria-labelledby="howt"><h2 id="howt">ثبّت التطبيق</h2><div id="hows"></div><div class="row" style="margin-top:14px"><button class="pri" id="howx" type="button">حسنًا</button><button class="sec" id="howc" type="button">انسخ الرابط</button></div></dialog>
 <div id="toast" role="status" hidden><span></span><button id="undo" data-a="undo">تراجع</button></div>
 <script>
 {
@@ -228,6 +231,12 @@ addEventListener('input',e=>{if(e.target.id=='note')edit(key(sel),'n',e.target.v
 addEventListener('keydown',e=>{if(e.target.id=='ied'&&(e.key=='Enter'||e.key=='Escape')){e.preventDefault();if(e.key=='Enter')X.edok();else ed='';all()}});
 addEventListener('change',e=>{const s=e.target.dataset?.s;if(!s)return;const v=e.target.value;edit('settings',s,s=='meth'?v:+v);if(s=='city')edit('settings','meth','');for(const k in hc)delete hc[k];today=now();all()});
 setInterval(()=>{const n=now();if(n!=today){if(sel==today)sel=anc=n;today=n;all()}else if(nx&&Date.now()>=nx[0])head();else tick()},1000);
+let ask=null;const mode=matchMedia('(display-mode: standalone)'),inst=()=>$('inst').hidden=mode.matches||navigator.standalone===true;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;inst()});addEventListener('appinstalled',()=>{ask=null;$('inst').hidden=true;if($('how').open)$('how').close()});mode.addEventListener?.('change',inst);inst();
+$('inst').onclick=async()=>{if(ask){const a=ask;ask=null;try{await a.prompt();if((await a.userChoice).outcome=='accepted')$('inst').hidden=true;return}catch{}}
+ const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||/Mac/.test(ua)&&navigator.maxTouchPoints>1,li=a=>'<ol>'+a.map(x=>`<li>${x}</li>`).join('')+'</ol>';
+ $('hows').innerHTML=(ios?li(['افتح هذه الصفحة في Safari','اضغط زر المشاركة <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>','اختر «إضافة إلى الشاشة الرئيسية» (Add to Home Screen)'])+'<p class="dim">إن سجلت شيئًا هنا، نزّل نسخة من الضبط أولًا ثم استعدها داخل التطبيق.</p>':/Android/.test(ua)?li(['افتح هذه الصفحة في Chrome','اضغط قائمة النقاط الثلاث ⋮','اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»'])+'<p class="dim">إن لم يظهر الخيار فقد يكون التطبيق مثبتًا بالفعل؛ ابحث عن «مفكرتي» بين تطبيقاتك.</p>':li(['افتح هذه الصفحة في Chrome أو Edge','اضغط علامة التثبيت في شريط العنوان، أو اختر التثبيت من قائمة المتصفح']));$('howc').textContent='انسخ الرابط';$('how').showModal()};
+$('howx').onclick=()=>$('how').close();$('howc').onclick=async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname);$('howc').textContent='نُسخ الرابط'}catch{$('howc').textContent=location.host+location.pathname}};
 const hr=auto();zk=hr>=3&&hr<12?'m':hr>=15&&hr<21?'e':hr>=21||hr<3?'n':'t';
 const start=d=>{if(d?.sel){sel=d.sel;anc=d.anc;zk=d.zk}all();for(const i of['it','ig','ih'])if(d?.[i])$(i).value=d[i];connect()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>({sel,anc,zk,it:$('it')?.value,ig:$('ig').value,ih:$('ih').value}));hot?.ready?hot.ready(start):start(hot?.data);

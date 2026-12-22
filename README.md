@@ -104,8 +104,10 @@ Loading a file replaces that month's task list and keeps everything else. If the
 ## 📲 Install it on your phone
 
 1. Open **[worof.github.io/planner](https://worof.github.io/planner/)** in Safari (iPhone) or Chrome (Android).
-2. Choose **Add to Home Screen**.
-3. Open it from the new icon **before** you start logging, because the installed app may keep its data separately from the browser.
+2. Tap **⬇ ثبّت التطبيق** at the top. Where the browser supports it, the install prompt opens. Otherwise, the app shows you the steps.
+3. Open **مفكرتي** from its new icon **before** you start logging, because the installed app may keep its data separately from the browser.
+
+The button disappears once you're using the installed app.
 
 ## 🔒 Privacy
 
