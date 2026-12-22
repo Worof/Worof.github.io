@@ -1,5 +1,5 @@
-# مفكرة الشهر
+# 🌙 مفكرة الشهر
 
-مفكرة شهرية عربية: صلوات وأذكار وبرنامج يومي بالنقاط وتقرير شهري، بالتقويم الهجري والميلادي.
+**[Open the planner](https://worof.github.io/planner/)** · [Screenshots, features and setup](../README.md)
 
-An Arabic Hijri/Gregorian monthly planner. All entries stay in the visitor's own browser; nothing is stored in this repository.
+An Arabic Hijri and Gregorian monthly planner. Entries stay in the visitor's own browser; nothing is stored in this repository.

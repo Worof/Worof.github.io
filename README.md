@@ -1,1 +1,123 @@
-# Worof.github.io
+<div align="center">
+
+<img src="planner/icon-192.png" width="96" alt="Planner icon: a white and turquoise eight-pointed star on cobalt">
+
+# 🌙 مفكرة الشهر · Monthly Planner
+
+**An Arabic planner for prayers, azkar, Quran and daily goals, with a score that shows how your month is going.**
+
+[![Open the planner](https://img.shields.io/badge/Open_the_planner-1b3fa8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://worof.github.io/planner/)
+
+![HTML5](https://img.shields.io/badge/HTML5-c9341a?logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-no_framework-2bb3bd?logo=javascript&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-works_offline-1b3fa8?logo=pwa&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-56608a)
+
+<img src="planner/assets/demo.gif" width="320" alt="Ticking off daily tasks while the score rises, then scrolling to the month report">
+
+</div>
+
+<p dir="rtl">مفكرة شهرية عربية تجمع الصلوات والأذكار وورد القرآن والمهام في صفحة واحدة، بالتقويمين الهجري والميلادي. سجّل يومك، واجمع نقاطك، وشاهد في نهاية الشهر أداءك وما عليك أن تراجعه.</p>
+
+## 📸 Screenshots
+
+| 🏠 Home | 📊 Month report | 📿 Azkar |
+|:---:|:---:|:---:|
+| <img src="planner/assets/home.png" width="240" alt="Prayer times, countdown and today's score"> | <img src="planner/assets/report.png" width="240" alt="Average, points, daily bars and consistency per task"> | <img src="planner/assets/azkar.png" width="240" alt="Morning azkar with tap counters"> |
+
+| 🗓️ Calendar | 🕌 Day view | 🌑 Dark mode |
+|:---:|:---:|:---:|
+| <img src="planner/assets/calendar.png" width="240" alt="Month grid of stars that fill as prayers are logged"> | <img src="planner/assets/day.png" width="240" alt="Prayers, sunnah, azkar and Quran pages for one day"> | <img src="planner/assets/dark.png" width="240" alt="Home screen in dark mode"> |
+
+**💻 On a larger screen**
+
+<img src="planner/assets/desktop.png" alt="Calendar beside the day view on desktop">
+
+<sub>Screenshots use sample data.</sub>
+
+## ✨ Features
+
+- 🗓️ **Two calendars:** switch between Hijri and Gregorian months. Each day shows both dates, and occasions such as Ramadan, Eid and the white days are marked.
+- 🕌 **Prayer times:** calculated for 31 cities, with a countdown to the next prayer. Tick each prayer and mark it as prayed in congregation.
+- ⭐ **Stars that fill:** each calendar day is an eight-pointed star that colours in as its five prayers are logged.
+- 📿 **Azkar counters:** morning, evening, after prayer, sleep and waking, plus a free tasbih.
+- 📖 **Quran:** log pages and follow your khatma through the month.
+- 🎯 **Daily programme:** 14 tasks worth 100 points a day.
+- 📈 **Month report:** average, streaks, trend, consistency per task, and what to review.
+- ✅ **Planning:** daily tasks, notes, monthly goals and your own habits.
+- 📴 **Offline and installable:** add it to your Home Screen and open it without a connection.
+- 💾 **Backup and restore:** save everything to a file and load it on another device.
+
+## 🎯 How scoring works
+
+| Task | Points |
+|---|:---:|
+| 📖 Read one juz of the Quran | 12 |
+| 📖 Read Surat al-Baqarah | 12 |
+| 🔁 Review Surat an-Nisa | 10 |
+| 📚 Study | 10 |
+| 🌅 Wake up early | 8 |
+| 💭 Reflect on an Islamic reading or talk | 8 |
+| 🚶 Walk | 6 |
+| 🌙 Witr prayer | 6 |
+| 📿 Tahlil, salawat, istighfar and tasbih | 5 each |
+| 🤲 Sunnah of Fajr and sunnah of Maghrib | 4 each |
+| **Total** | **100** |
+
+Each dhikr has a daily target of 100, which you can change, and part of the target earns part of the points. The five daily prayers are tracked separately and don't affect the score.
+
+The report starts from the first day you log in a Hijri month and leaves today out of the average until the day is over. When the month ends, it becomes the final report.
+
+## 📲 Install it on your phone
+
+1. Open **[worof.github.io/planner](https://worof.github.io/planner/)** in Safari (iPhone) or Chrome (Android).
+2. Choose **Add to Home Screen**.
+3. Open it from the new icon **before** you start logging, because the installed app may keep its data separately from the browser.
+
+## 🔒 Privacy
+
+There is no account, server or tracking code. What you log stays in your own browser and is never sent to this repository. The page loads its fonts from Google Fonts.
+
+> ⚠️ Clearing your browser data erases your progress, and devices don't sync. Download a backup regularly from **الضبط** (Settings).
+
+## 🛠️ Run it locally
+
+```bash
+git clone https://github.com/Worof/Worof.github.io.git
+cd Worof.github.io/planner
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000`. There is nothing to build or install.
+
+```text
+planner/
+├── index.html             the whole app: markup, styles and script
+├── sw.js                  offline support
+├── manifest.webmanifest   install settings
+├── icon-192.png, icon-512.png
+└── assets/                images for this README
+```
+
+**To adapt it,** edit these lists in `planner/index.html`:
+
+- `PG`: programme tasks and points (keep the total at 100)
+- `ZK`: azkar texts and counts
+- `CT`: cities
+- `MT`: prayer time calculation methods
+
+## 📌 Good to know
+
+- Prayer times are calculated and can differ from your mosque by a few minutes.
+- Hijri dates follow the Umm al-Qura calendar. You can shift them by one or two days in Settings to match your country.
+- Please check the azkar against a trusted book such as *Hisn al-Muslim*. Corrections are welcome through an [issue](https://github.com/Worof/Worof.github.io/issues).
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Worof
+
+<div align="center">
+
+⭐ **If the planner helps you, give the repository a star.**
+
+</div>
