@@ -43,7 +43,7 @@
 - 🕌 **Prayer times:** calculated for 31 cities, with a countdown to the next prayer. Tick each prayer and mark it as prayed in congregation.
 - ⭐ **One score:** log your day once. The week, month and year are averages of the same daily scores.
 - 📅 **Month and year views:** each star or square is a day, coloured by its score. Tap one to open it.
-- 📿 **Azkar counters:** morning, evening, after prayer, sleep and waking, plus a free tasbih.
+- 📿 **Azkar counters:** morning, evening, sleep and waking, and after each of the five prayers separately, plus a free tasbih.
 - 📖 **Quran:** log pages and follow your khatma through the month.
 - 🎯 **Goals that move by themselves:** link a goal to a task, Quran pages, prayers or fasting, for a month, a year or your own dates. A marker shows where you should be today.
 - 🔗 **Linked tasks:** prayers, azkar, Quran and fasting can count towards your score, and you still log them only once.
