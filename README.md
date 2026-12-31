@@ -46,6 +46,8 @@
 - 📿 **Azkar counters:** morning, evening, sleep and waking, and after each of the five prayers separately, plus a free tasbih.
 - 📖 **Quran:** log pages and follow your khatma through the month.
 - 🎯 **Goals that move by themselves:** link a goal to a task, Quran pages, prayers or fasting, for a month, a year or your own dates. A marker shows where you should be today.
+- ☀️ **A clear Today screen:** what's left comes first, finished tasks fold away, and worship and one-off things have their own tabs.
+- 💡 **Suggested goals:** built from your own tasks and added with one tap.
 - 🔗 **Linked tasks:** prayers, azkar, Quran and fasting can count towards your score, and you still log them only once.
 - 🛌 **Excused days:** mark a rest day or skip one task, and it won't lower your average.
 - 📈 **Reports:** average, points, streaks, comparison with the previous period, consistency per task, and what to review.
@@ -66,7 +68,7 @@
 - Rest days and excused tasks are left out. A day with tasks and nothing logged counts as zero.
 - Changing a task's importance, target or days takes effect from today. Past scores stay as they were.
 
-The app explains this too, with your own numbers, under **كيف تُحسب؟**
+The app explains this too, with your own numbers, under the **؟** button on the Today screen
 
 ## ✏️ Your own tasks
 
@@ -74,7 +76,7 @@ The app explains this too, with your own numbers, under **كيف تُحسب؟**
 |:---:|:---:|
 | <img src="planner/assets/start.png" width="240" alt="Choosing daily tasks from suggestions"> | <img src="planner/assets/edit.png" width="240" alt="Form for a task's importance, days and duration"> |
 
-Nothing is chosen for you. Pick from the suggestions or write your own, then set its importance, daily count, weekdays, and whether it continues or ends this month. Manage them from **إدارة المهام**.
+Nothing is chosen for you. Start from a ready set, pick from the suggestions or write your own, then set its importance, daily count, weekdays, and whether it continues or ends this month. Manage them from **إدارة المهام**.
 
 **Coming from the first version?** Your tasks, habits, goals and logged days carry over the first time you open this one. When a monthly list ends, one tap on **واصلها** continues it.
 
