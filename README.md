@@ -4,7 +4,7 @@
 
 # 🌙 مفكرة الشهر · Monthly Planner
 
-**An Arabic planner for prayers, azkar, Quran and daily goals, with a score that shows how your month is going.**
+**An Arabic planner for prayers, azkar, Quran and daily goals, with one daily score that feeds your week, month, year and goals.**
 
 [![Open the planner](https://img.shields.io/badge/Open_the_planner-1b3fa8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://worof.github.io/planner/)
 
@@ -13,25 +13,27 @@
 ![PWA](https://img.shields.io/badge/PWA-works_offline-1b3fa8?logo=pwa&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-56608a)
 
-<img src="planner/assets/demo.gif" width="320" alt="Ticking off daily tasks while the score rises, then scrolling to the month report">
+<img src="planner/assets/demo.gif" width="320" alt="Ticking off daily tasks while the score rises, then opening the month, year and goals">
 
 </div>
 
-<p dir="rtl">مفكرة شهرية عربية تجمع الصلوات والأذكار وورد القرآن والمهام في صفحة واحدة، بالتقويمين الهجري والميلادي. اختر مهامك لكل شهر وحدد نقاطها، ثم سجّل يومك، واجمع نقاطك، وشاهد في نهاية الشهر أداءك وما عليك أن تراجعه.</p>
+<p dir="rtl">مفكرة شهرية عربية تجمع الصلوات والأذكار وورد القرآن والمهام في صفحة واحدة، بالتقويمين الهجري والميلادي. اختر مهامك وسجّل يومك مرة واحدة، ومنه تُحسب نتيجة الأسبوع والشهر والسنة وتتقدم أهدافك.</p>
 
 ## 📸 Screenshots
 
-| 🏠 Home | 📊 Month report | 📿 Azkar |
-|:---:|:---:|:---:|
-| <img src="planner/assets/home.png" width="240" alt="Prayer times, countdown and today's score"> | <img src="planner/assets/report.png" width="240" alt="Average, points, daily bars and consistency per task"> | <img src="planner/assets/azkar.png" width="240" alt="Morning azkar with tap counters"> |
+**[See it with sample data](https://worof.github.io/planner/#demo)**. Nothing you tap there is saved.
 
-| 🗓️ Calendar | 🕌 Day view | 🌑 Dark mode |
+| ☀️ Today | 📅 Month | 📊 Year |
 |:---:|:---:|:---:|
-| <img src="planner/assets/calendar.png" width="240" alt="Month grid of stars that fill as prayers are logged"> | <img src="planner/assets/day.png" width="240" alt="Prayers, sunnah, azkar and Quran pages for one day"> | <img src="planner/assets/dark.png" width="240" alt="Home screen in dark mode"> |
+| <img src="planner/assets/home.png" width="240" alt="Today's score linked to the week, month and year"> | <img src="planner/assets/month.png" width="240" alt="Month grid of stars coloured by each day's score"> | <img src="planner/assets/year.png" width="240" alt="Year average with a tile of daily squares for each month"> |
+
+| 🎯 Goals | 📿 Azkar | 🌑 Dark mode |
+|:---:|:---:|:---:|
+| <img src="planner/assets/goals.png" width="240" alt="Goals with progress bars and a marker for the expected pace"> | <img src="planner/assets/azkar.png" width="240" alt="Morning azkar with tap counters"> | <img src="planner/assets/dark.png" width="240" alt="Today in dark mode"> |
 
 **💻 On a larger screen**
 
-<img src="planner/assets/desktop.png" alt="Calendar beside the day view on desktop">
+<img src="planner/assets/desktop.png" alt="Month calendar beside its result on desktop">
 
 <sub>Screenshots use sample data.</sub>
 
@@ -39,32 +41,42 @@
 
 - 🗓️ **Two calendars:** switch between Hijri and Gregorian months. Each day shows both dates, and occasions such as Ramadan, Eid and the white days are marked.
 - 🕌 **Prayer times:** calculated for 31 cities, with a countdown to the next prayer. Tick each prayer and mark it as prayed in congregation.
-- ⭐ **Stars that fill:** each calendar day is an eight-pointed star that colours in as its five prayers are logged.
+- ⭐ **One score:** log your day once. The week, month and year are averages of the same daily scores.
+- 📅 **Month and year views:** each star or square is a day, coloured by its score. Tap one to open it.
 - 📿 **Azkar counters:** morning, evening, after prayer, sleep and waking, plus a free tasbih.
 - 📖 **Quran:** log pages and follow your khatma through the month.
-- 🎯 **Monthly programme:** your own daily tasks and points, scored out of 100.
-- 📈 **Month report:** average, streaks, trend, consistency per task, and what to review.
-- ✅ **Planning:** daily tasks, notes, monthly goals and your own habits.
+- 🎯 **Goals that move by themselves:** link a goal to a task, Quran pages, prayers or fasting, for a month, a year or your own dates. A marker shows where you should be today.
+- 🔗 **Linked tasks:** prayers, azkar, Quran and fasting can count towards your score, and you still log them only once.
+- 🛌 **Excused days:** mark a rest day or skip one task, and it won't lower your average.
+- 📈 **Reports:** average, points, streaks, comparison with the previous period, consistency per task, and what to review.
+- ✅ **Day list and notes:** one-off things to do, with a time if you want.
 - 📴 **Offline and installable:** add it to your Home Screen and open it without a connection.
 - 💾 **Backup and restore:** save everything to a file and load it on another device.
 
-## 🎯 Your own monthly programme
+## 🧮 How the score works
 
-The app starts with no tasks. You choose them for each Hijri month:
+| Level | How it is worked out |
+|---|---|
+| **Day** | 100 points shared among that day's tasks by importance. Half of a counted task earns half its points. |
+| **Week, month, year** | The average of their days. |
+| **Goals** | Counted from the same daily entries. They don't change your score. |
 
-| 🌱 Start empty | ✏️ Edit any task |
+- Counting starts on the first day you log.
+- Today joins the averages once it is over.
+- Rest days and excused tasks are left out. A day with tasks and nothing logged counts as zero.
+- Changing a task's importance, target or days takes effect from today. Past scores stay as they were.
+
+The app explains this too, with your own numbers, under **كيف تُحسب؟**
+
+## ✏️ Your own tasks
+
+| 🌱 Start | ✏️ Edit any task |
 |:---:|:---:|
-| <img src="planner/assets/start.png" width="240" alt="A new month with no tasks and buttons to add the first one"> | <img src="planner/assets/edit.png" width="240" alt="Task list in edit mode with the form open for one task"> |
+| <img src="planner/assets/start.png" width="240" alt="Choosing daily tasks from suggestions"> | <img src="planner/assets/edit.png" width="240" alt="Form for a task's importance, days and duration"> |
 
-- ➕ **Add** a task with its own points, and a daily count if it's something you count.
-- ✏️ **Edit or delete** any task from **تعديل المهام**. Deleting one keeps it in the days you already logged.
-- 📋 **Copy** last month's tasks into a new month, or start fresh.
-- 📂 **Load from a file** with **أضف من ملف**, handy for preparing a list or sharing one with friends.
-- 💯 **Score:** each day is worked out of 100, however many tasks or points you use. Counted tasks earn part of their points for part of the count.
+Nothing is chosen for you. Pick from the suggestions or write your own, then set its importance, daily count, weekdays, and whether it continues or ends this month. Manage them from **إدارة المهام**.
 
-Tasks added after you start logging count from that day on. Changing a task's points recalculates earlier days. The five daily prayers are tracked separately and don't affect the score.
-
-The report starts from the first day you log in a Hijri month and leaves today out of the average until the day is over. When the month ends, it becomes the final report.
+**Coming from the first version?** Your tasks, habits, goals and logged days carry over the first time you open this one. When a monthly list ends, one tap on **واصلها** continues it.
 
 <details>
 <summary><b>📂 Task file format</b></summary>
@@ -97,7 +109,7 @@ Start from [`planner/examples/tasks.json`](planner/examples/tasks.json):
 | `g` | Daily count, only for counted tasks |
 | `h` | Tip shown in the report, optional |
 
-Loading a file replaces that month's task list and keeps everything else. If the month already has tasks, load it with **استعد نسخة** in Settings.
+Load it from **إدارة المهام** with **أضف مهام من ملف**. Its tasks are added to that month and everything else is kept. For the current month, they count from today.
 
 </details>
 
