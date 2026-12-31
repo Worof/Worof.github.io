@@ -1,4 +1,4 @@
-# 🌙 مفكرة الشهر
+# 🌙 مَدار · Madar
 
 **[Open the planner](https://worof.github.io/planner/)** · [Screenshots, features and setup](../README.md)
 

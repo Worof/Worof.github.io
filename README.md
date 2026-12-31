@@ -2,9 +2,9 @@
 
 <img src="planner/icon-192.png" width="96" alt="Planner icon: a white and turquoise eight-pointed star on cobalt">
 
-# 🌙 مفكرة الشهر · Monthly Planner
+# 🌙 مَدار · Madar
 
-**An Arabic planner for prayers, azkar, Quran and daily goals, with one daily score that feeds your week, month, year and goals.**
+**Madar means orbit: days turn into a month, then a year. An Arabic planner for prayers, azkar, Quran and daily goals, with one daily score that feeds your week, month, year and goals.**
 
 [![Open the planner](https://img.shields.io/badge/Open_the_planner-1b3fa8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://worof.github.io/planner/)
 
@@ -17,7 +17,7 @@
 
 </div>
 
-<p dir="rtl">مفكرة شهرية عربية تجمع الصلوات والأذكار وورد القرآن والمهام في صفحة واحدة، بالتقويمين الهجري والميلادي. اختر مهامك وسجّل يومك مرة واحدة، ومنه تُحسب نتيجة الأسبوع والشهر والسنة وتتقدم أهدافك.</p>
+<p dir="rtl">مَدار مفكرة عربية تجمع الصلوات والأذكار وورد القرآن والمهام في صفحة واحدة، بالتقويمين الهجري والميلادي. اختر مهامك وسجّل يومك مرة واحدة، ومنه تُحسب نتيجة الأسبوع والشهر والسنة وتتقدم أهدافك.</p>
 
 ## 📸 Screenshots
 
@@ -124,7 +124,7 @@ Load it from **إدارة المهام** with **أضف مهام من ملف**. I
 
 1. Open **[worof.github.io/planner](https://worof.github.io/planner/)** in Safari (iPhone) or Chrome (Android).
 2. Tap **⬇ ثبّت** at the top. Where the browser supports it, the install prompt opens. Otherwise, the app shows you the steps.
-3. Open **مفكرتي** from its new icon **before** you start logging, because the installed app may keep its data separately from the browser.
+3. Open **مدار** from its new icon **before** you start logging, because the installed app may keep its data separately from the browser.
 
 The button disappears once you're using the installed app.
 
