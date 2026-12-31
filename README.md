@@ -31,6 +31,10 @@
 |:---:|:---:|:---:|
 | <img src="planner/assets/goals.png" width="240" alt="Goals with progress bars and a marker for the expected pace"> | <img src="planner/assets/azkar.png" width="240" alt="Morning azkar with tap counters"> | <img src="planner/assets/dark.png" width="240" alt="Today in dark mode"> |
 
+| 📄 Report |
+|:---:|
+| <img src="planner/assets/report.png" width="240" alt="Choosing a period for the PDF report, with a preview"> |
+
 **💻 On a larger screen**
 
 <img src="planner/assets/desktop.png" alt="Month calendar beside its result on desktop">
@@ -52,6 +56,7 @@
 - 🛌 **Excused days:** mark a rest day or skip one task, and it won't lower your average.
 - 📈 **Reports:** average, points, streaks, comparison with the previous period, consistency per task, and what to review.
 - ✅ **Day list and notes:** one-off things to do, with a time if you want.
+- 📄 **PDF report:** download a daily, weekly, monthly, yearly or custom report from **التقرير**. It is made on your device, and your notes are left out unless you add them.
 - 📴 **Offline and installable:** add it to your Home Screen and open it without a connection.
 - 💾 **Backup and restore:** save everything to a file and load it on another device.
 
@@ -127,7 +132,7 @@ The button disappears once you're using the installed app.
 
 There is no account, server or tracking code. What you log stays in your own browser and is never sent to this repository. The page loads its fonts from Google Fonts.
 
-> ⚠️ Clearing your browser data erases your progress, and devices don't sync. Download a backup regularly from **الضبط** (Settings).
+> ⚠️ Clearing your browser data erases your progress, and devices don't sync. Download a backup regularly from **الضبط** (Settings, the icon at the top).
 
 ## 🛠️ Run it locally
 
