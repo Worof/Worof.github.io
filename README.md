@@ -73,7 +73,7 @@
 - Rest days and excused tasks are left out. A day with tasks and nothing logged counts as zero.
 - Changing a task's importance, target or days takes effect from today. Past scores stay as they were.
 
-The app explains this too, with your own numbers, under the **؟** button on the Today screen
+The app explains this too, with your own numbers, under the **؟** button on the Today screen.
 
 ## ✏️ Your own tasks
 
@@ -123,7 +123,7 @@ Load it from **إدارة المهام** with **أضف مهام من ملف**. I
 ## 📲 Install it on your phone
 
 1. Open **[worof.github.io/planner](https://worof.github.io/planner/)** in Safari (iPhone) or Chrome (Android).
-2. Tap **⬇ ثبّت التطبيق** at the top. Where the browser supports it, the install prompt opens. Otherwise, the app shows you the steps.
+2. Tap **⬇ ثبّت** at the top. Where the browser supports it, the install prompt opens. Otherwise, the app shows you the steps.
 3. Open **مفكرتي** from its new icon **before** you start logging, because the installed app may keep its data separately from the browser.
 
 The button disappears once you're using the installed app.
